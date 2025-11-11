@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Responsive Product Gallery</title>
+  <link rel="stylesheet" href="style.css" />
+  <!--
+    ==============================================
+    Title      : Task 2 — Responsive Product Gallery
+    Objective  : Build a responsive, accessible product grid
+    Author     : <Your Name / Roll No.>
+    Notes      : Uses CSS Grid with auto-fit/minmax and inline SVG images
+    ==============================================
+  -->
+</head>
+<body>
+  <header class="site-header">
+    <h1 class="title">Featured Products</h1>
+    <p class="subtitle">Clean, colorful, and truly responsive cards</p>
+  </header>
+
+  <main>
+    <!-- Responsive Grid -->
+    <section class="gallery container" aria-label="Products">
+      <!-- Card 1 -->
+      <article class="card" tabindex="0">
+        <img class="thumb"
+             width="1000" height="400" loading="lazy"
+             alt="Leather Wallet placeholder image"
+             <img src="bat3.jpg">
+        <h3 class="name"><strong>MRF Bat</strong></h3>
+        <p class="desc">Made with 100% English Willow.</p>
+        <div class="meta">
+          <span class="price">₹12,999</span>
+          <a href="#" class="btn">View</a>
+        </div>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="card" tabindex="0">
+        <img class="thumb"
+             width="1000" height="400" loading="lazy"
+             alt="Backpack placeholder image"
+             <img src="bat2.webp"
+        <h3 class="name"><strong>SS bat</strong></h3>
+        <p class="desc">made in england.</p>
+        <div class="meta">
+          <span class="price">₹10,499</span>
+          <a href="#" class="btn">View</a>
+        </div>
+      </article>
+
+      <!-- Card 3 -->
+      <article class="card" tabindex="0">
+        <img class="thumb"
+             width="1000" height="400" loading="lazy"
+             alt="Sunglasses placeholder image"
+             <img src="ball.webp"
+        <h3 class="name"><strong>Kookaburra</strong></h3>
+        <p class="desc">High-Quality Leather: Made from premium alum-tanned leather, which offers excellent hardness and longevity during play.</p>
+        <div class="meta">
+          <span class="price">₹5,999</span>
+          <a href="#" class="btn">View</a>
+        </div>
+      </article>
+
+      <!-- Card 4 -->
+      <article class="card" tabindex="0">
+        <img class="thumb"
+             width="1000" height="400" loading="lazy"
+             alt="Watch placeholder image"
+             <img src="DSCHelmet.webp"
+        <h3 class="name"><strong>Classic Watch</strong></h3>
+        <p class="desc">Stainless steel with leather strap.</p>
+        <div class="meta">
+          <span class="price">₹4,999</span>
+          <a href="#" class="btn">View</a>
+        </div>
+      </article>
+
+      <!-- Card 5 -->
+      <article class="card" tabindex="0">
+        <img class="thumb"
+             width="1000" height="400" loading="lazy"
+             alt="Shoes placeholder image"
+             <img src="shoes.png"
+        <h3 class="name"><strong>shoes</strong></h3>
+        <p class="desc">PUMA Bowling 22.1 is a cricket shoe designed to provide speed, stability, and support for bowlers. .</p>
+        <div class="meta">
+          <span class="price">₹12,999</span>
+          <a href="#" class="btn">View</a>
+        </div>
+      </article>
+
+      <!-- Card 6 -->
+      <article class="card" tabindex="0">
+        <img class="thumb"
+             width="1000" height="400" loading="lazy"
+             alt="Belt placeholder image"
+             src="Kit.jpg"
+        <p class="desc"><center>Cricket Complete Set is made out of Excellent Quality Material
+        It Comes in full Size with whole items of Cricket
+        Designed for : Training and Matches.</center></p>
+        <div class="meta">
+          <span class="price">₹20,999</span>
+          <a href="#" class="btn">View</a>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">© <span id="y"></span> Your Brand</footer>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
